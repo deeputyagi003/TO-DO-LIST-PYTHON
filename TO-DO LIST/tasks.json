@@ -1,0 +1,15 @@
+[
+    {
+        "task": "study",
+        "completed": false,
+        "complete": true
+    },
+    {
+        "task": "lunch",
+        "completed": true
+    },
+    {
+        "task": "study",
+        "completed": false
+    }
+]
